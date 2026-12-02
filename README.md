@@ -11,7 +11,7 @@
 <!-- <a target="blank"><img align="left" src="./assets/profile_pic.gif" /></a> -->
 
 
-I'm **`Diego Barrios`** an 20 y.o. Systems engineering student from Barranquilla "Atlantico",
+I'm **`Diego Barrios`** an 21 y.o. Systems engineering student from Barranquilla "Atlantico",
 and a self-taught developer with deep passion for Computer-Science and Technologies.
 
 
