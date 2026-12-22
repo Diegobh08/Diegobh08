@@ -57,6 +57,5 @@ Soy estudiante de **Ingeniería de Sistemas**, apasionado por la tecnología, el
 ![](https://github-contributor-stats.vercel.app/api?username=Diegobh08&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Diegobh08&icon=2&color=11)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
