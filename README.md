@@ -1,8 +1,11 @@
 <div align="center">
-  <p>Visitor count</p>
-  <img src="https://profile-counter.glitch.me/Diegobh08/count.svg"/>
-  <br/>
+
+<div align="center">
+  <h3>👁️ Profile Visitors</h3>
+  <br>
+  <img src="https://komarev.com/ghpvc/?username=Diegobh08&label=PROFILE+VIEWS&color=B8E986&style=for-the-badge" alt="Profile views"/>
 </div>
+
 <div>
   <img src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
