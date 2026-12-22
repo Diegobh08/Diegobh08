@@ -6,11 +6,34 @@
   <img src="https://komarev.com/ghpvc/?username=Diegobh08&label=PROFILE+VIEWS&color=B8E986&style=for-the-badge" alt="Profile views"/>
 </div>
 
-<div>
-  <img src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diegobh08&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+
+<div align="center">
+
+  <!-- GitHub Stats -->
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false"
+    height="180"
+    alt="GitHub Statistics"
+  />
+
+  <!-- Most Used Languages -->
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegobh08&theme=tokyonight&hide_border=true&layout=compact"
+    height="180"
+    alt="Most Used Languages"
+  />
+
+  <br/><br/>
+
+  <!-- Activity Graph -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Diegobh08&theme=tokyo-night&hide_border=true"
+    width="95%"
+    alt="GitHub Activity Graph"
+  />
+
 </div>
+
 
 ---
 
