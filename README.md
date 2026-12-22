@@ -1,3 +1,16 @@
+<div align="center">
+  <p>Visitor count</p>
+  <img src="https://profile-counter.glitch.me/Diegobh08/count.svg"/>
+  <br/>
+</div>
+<div>
+  <img src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegobh08&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Diegobh08&bg_color=212121&color=ffffff&line=404db0&point=ffcd42&area=true&hide_border=true"/>
+</div>
+
+---
+
 # 💫 About Me:
 Soy estudiante de **Ingeniería de Sistemas**, apasionado por la tecnología, el desarrollo de software y la innovación. Me interesa el diseño y desarrollo de aplicaciones web y de escritorio, la programación, las bases de datos y la creación de soluciones tecnológicas que respondan a necesidades reales. Me encuentro en constante aprendizaje, fortaleciendo mis habilidades en diferentes lenguajes, herramientas y tecnologías, mientras desarrollo proyectos académicos y personales que me permiten transformar ideas en soluciones funcionales. Mi objetivo es crecer como desarrollador, adquirir experiencia y contribuir al mundo tecnológico a través de la creatividad, el pensamiento lógico y la mejora continua.
 
