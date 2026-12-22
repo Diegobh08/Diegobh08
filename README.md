@@ -1,23 +1,21 @@
-<div align="center">
 
 <div align="center">
+
+  <!-- PROFILE VISITORS -->
   <h3>👁️ Profile Visitors</h3>
-  <br>
   <img src="https://komarev.com/ghpvc/?username=Diegobh08&label=PROFILE+VIEWS&color=B8E986&style=for-the-badge" alt="Profile views"/>
-</div>
 
+  <br/><br/>
 
-<div align="center">
-
-  <!-- GitHub Stats -->
-  <img 
-    src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false"
+  <!-- GITHUB STATS -->
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Diegobh08&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false"
     height="180"
     alt="GitHub Statistics"
   />
 
-  <!-- Most Used Languages -->
-  <img 
+  <!-- TOP LANGUAGES -->
+  <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diegobh08&theme=tokyonight&hide_border=true&layout=compact"
     height="180"
     alt="Most Used Languages"
@@ -25,14 +23,15 @@
 
   <br/><br/>
 
-  <!-- Activity Graph -->
+  <!-- ACTIVITY GRAPH -->
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Diegobh08&theme=tokyo-night&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Diegobh08&theme=tokyo-night&hide_border=true"
     width="95%"
     alt="GitHub Activity Graph"
   />
 
 </div>
+
 
 
 ---
